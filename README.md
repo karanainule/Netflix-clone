@@ -15,8 +15,6 @@
 - [Home Page](#home-page)
 - [Technologies Used](#technologies-used)
 - [Installation](#installation)
-- [Future Improvements](#future-improvements)
-- [License](#license)
 
 # Project Walk-Through
 
